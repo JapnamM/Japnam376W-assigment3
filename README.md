@@ -1,10 +1,13 @@
 # LogLens - find all your log problems fast
 
-LogLens is a really simple program that tells you what's happening in your logs. It is useful for developers, IT staff, customers, and anybody who has a computer. You don't really need to know anything about log files to get started. It finds problems in your files, so you can use it to make decisions about your system. Your data is always 100% secure.
+A local Python command-line script called LogLens counts records in a CSV log file. All records (or any log level) may be counted. It doesn't identify failures and fix your CSV. Reads the file with no changes made, and doesn't upload the data.
+
+This guide is intended for computing students, and for new technical interns who are familiar with using a terminal and have some background knowledge about CSV files. See (docs/INSTALL.md) for a step-by-step setup and troubleshooting guide.
 
 ## Requirements and things
 
-You need Python. Most computers already have it, and version 3.6 or later should be good enough. It works on Windows, Mac, and Linux. Other than that, there is not much to know.
+- Python 3.10 or newer. LogLens uses only the Python standard library; there is no package to install with pip.
+- The files in this repository, including loglens.py and the sample CSV in data/.
 
 ## Get started
 
