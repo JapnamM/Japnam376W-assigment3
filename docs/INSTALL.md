@@ -1,10 +1,17 @@
 # How to install LogLens and use it
 
-This tutorial explains how to get the repository, how to execute the included sample and how to use your own CSV file. LogLens is a local CSV log counter. It is not a file repair tool or a tool for diagnosis of system failures. If you're looking for a shorter overview, check out the [LogLens README](../README.md).
+LogLens is a script in local python to count number of records in csv log files. These directions assume that the student or new technical intern has used a terminal and has not used LogLens. If you are looking for a shorter overview, check out the [README](../README.md)
 
 ## Things you need
 
-Requires Python 3.10 or above, and a terminal. The LogLens script requires nothing to be installed with pip or connected with the network and only relies on the Python standard library.
+- Python 3.10 or newer. There is no requirement for any package or `pip`. LogLens only requires Python's standard library.
+- A terminal, and files from this repository. You can use the included sample CSV prior to using your own file.
+Check your Python version:
+
+```bash
+python --version
+```
+The commands below use `python`. If your computer uses `python3` or `py` to start Python 3.10 or newer, use that launcher instead.
 
 ## Getting the program
 
