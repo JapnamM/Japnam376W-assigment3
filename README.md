@@ -2,7 +2,7 @@
 
 A local Python command-line script called LogLens counts records in a CSV log file. All records (or any log level) may be counted. It doesn't identify failures and fix your CSV. Reads the file with no changes made, and doesn't upload the data.
 
-This guide is intended for computing students, and for new technical interns who are familiar with using a terminal and have some background knowledge about CSV files. See (docs/INSTALL.md) for a step-by-step setup and troubleshooting guide.
+This guide is intended for computing students, and for new technical interns who are familiar with using a terminal and have some background knowledge about CSV files. See [Set up and run LogLens](docs/INSTALL.md) for a step-by-step setup and troubleshooting guide.
 
 ## Requirements and things
 
