@@ -10,7 +10,7 @@ This guide is intended for computing students, and for new technical interns who
 2.The files of this repository, such as loglens.py and the sample CSV in data/.
 
 ## Get started
-1.On the GitHub page of this repository click Code → Download ZIP and unzip the file.
+  1.On the GitHub page of this repository click Code → Download ZIP and unzip the file.
   
 2. Link the extracted repository to the current location using the link button on the right.4. In the extracted repository, in the root folder, that is the folder that contains loglens.py, data/, and docs/, open a terminal.
    
