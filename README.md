@@ -1,4 +1,4 @@
-# LogLens - find all your log problems fast
+# LogLens
 
 Using the local command in Python named LogLens, you can count how many items are in a CSV log. You can count all items, or you can count based on a specific log level. This will not locate problems in your CSV or attempt to solve them. This will read a file without making any edits and will not upload the data.
 
