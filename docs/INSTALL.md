@@ -15,13 +15,11 @@ The commands below use `python`. If your computer uses `python3` or `py` to star
 
 ## Getting the program
 
-Get LogLens from the GitHub website. Look for the green button and download a ZIP. Then extract it. Make sure you are in the right place in the terminal, because you will need that later. Once everything is done, you can install it.
+From the main page of this repository click Code → Download ZIP
 
-Run this command:
+Unzip the downloaded file. Navigate to a terminal in the root of the unzipped repository (ie. the directory which contains docs/, data/, and loglens.py)
 
-pip install loglens
-
-Then move on to the next step.
+In that directory run the following commands. There is no LogLens package to install. Once you have downloaded the code you do not need an internet connection to run the code.
 
 ## Running a check
 
