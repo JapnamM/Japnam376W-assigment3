@@ -5,9 +5,9 @@ A local Python command-line script called LogLens counts records in a CSV log fi
 This guide is intended for computing students, and for new technical interns who are familiar with using a terminal and have some background knowledge about CSV files. See [Set up and run LogLens](docs/INSTALL.md) for a step-by-step setup and troubleshooting guide.
 
 ## Requirements and things
-   1. Python 3.10 or newer. LogLens only needs the standard library of Python and no package can be installed with pip.
+1. Python 3.10 or newer. LogLens only needs the standard library of Python and no package can be installed with pip.
 
-   2.The files of this repository, such as loglens.py and the sample CSV in data/.
+2.The files of this repository, such as loglens.py and the sample CSV in data/.
 
 ## Get started
 1.On the GitHub page of this repository click Code → Download ZIP and unzip the file.
