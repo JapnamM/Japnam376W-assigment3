@@ -5,21 +5,20 @@ A local Python command-line script called LogLens counts records in a CSV log fi
 This guide is intended for computing students, and for new technical interns who are familiar with using a terminal and have some background knowledge about CSV files. See [Set up and run LogLens](docs/INSTALL.md) for a step-by-step setup and troubleshooting guide.
 
 ## Requirements and things
-
-- Python 3.10 or newer. LogLens uses only the Python standard library; there is no package to install with pip.
-- The files in this repository, including loglens.py and the sample CSV in data/.
+  1.Python 3.10 or newer. LogLens requires nothing more than the Python standard library and there is
+  no package that can be installed using pip.
+  
+  2.The files of this repository, such as loglens.py and the sample CSV in data/.
 
 ## Get started
-
-First, get the project files from GitHub. Then install the program using `pip install log-lens` and run it by typing `loglens`. If you can't make it work, see docs/INSTALL.md. You probably won't need those instructions.
-
-## Using the program
-
-Run the following command after you have found the correct folder:
-
-`loglens --input mylog.csv --severity error`
-
-The software scans your log, fixes mistakes, and shows you what went wrong. You will see a number once it is finished. You can also run it on real production files without worrying about any side effects.
+  1.On the GitHub page of this repository click Code → Download ZIP and unzip the file.
+  
+  2. Link the extracted repository to the current location using the link button on the right.4. In the extracted repository, in the root folder, that is the folder that contains loglens.py, data/, and docs/, open a terminal.
+  3. Run this command:
+  4. For example, to run, use the following command: python loglens.py --file data/sample_logs.csv --level ERROR
+   Expected output:
+   Records matching ERROR: 2
+The examples employ the python language. Use the Python launcher python3 or py if your computer has python3 or py as its launcher, and the version is 3.10 or above. If you need assistance finding the repository root or running a command, see the [detailed setup instructions](docs/INSTALL.md).
 
 ## Input format
 
