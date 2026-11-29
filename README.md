@@ -53,4 +53,4 @@ See [Run your own file and troubleshoot](docs/INSTALL.md#run-your-own-file) for 
 
 ## Questions
 
-If a command fails see the [troubleshooting guide](docs/INSTALL.md#problems-and-fixes). When filing an issue on GitHub be sure to include the command used, any errors that resulted and any environment details (avoid including private log data). If an example is needed include a small CSV that does not contain private dataincluding private log data). If an example is needed include a small CSV that does not contain private data.
+If a command fails see the [troubleshooting guide](docs/INSTALL.md#problems-and-fixes). When filing an issue on GitHub be sure to include the command used, any errors that resulted and any environment details (avoid including private log data). If an example is needed include a small CSV that does not contain private dataincluding private log data). 
