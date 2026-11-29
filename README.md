@@ -14,10 +14,19 @@ This guide is intended for computing students, and for new technical interns who
   1.On the GitHub page of this repository click Code → Download ZIP and unzip the file.
   
   2. Link the extracted repository to the current location using the link button on the right.4. In the extracted repository, in the root folder, that is the folder that contains loglens.py, data/, and docs/, open a terminal.
-  3. Run this command:
-  4. For example, to run, use the following command: python loglens.py --file data/sample_logs.csv --level ERROR
+  2. From the repository root, run:
+
+   ```bash
+   python loglens.py --file data/sample_logs.csv --level ERROR
+   ```
+
    Expected output:
+
+   ```text
    Records matching ERROR: 2
+   ```
+
+The examples use `python` as the command to start Python. If your computer uses `python3` or `py` to start Python 3.10 or newer, use that command instead. For help finding the repository root, see the [detailed setup instructions](docs/INSTALL.md).
 The examples employ the python language. Use the Python launcher python3 or py if your computer has python3 or py as its launcher, and the version is 3.10 or above. If you need assistance finding the repository root or running a command, see the [detailed setup instructions](docs/INSTALL.md).
 
 ## Input format
