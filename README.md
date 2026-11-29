@@ -5,14 +5,15 @@ A local Python command-line script called LogLens counts records in a CSV log fi
 This guide is intended for computing students, and for new technical interns who are familiar with using a terminal and have some background knowledge about CSV files. See [Set up and run LogLens](docs/INSTALL.md) for a step-by-step setup and troubleshooting guide.
 
 ## Requirements and things
-1. Python 3.10 or newer. LogLens only needs the standard library of Python and no package can be installed with pip.
+Python 3.10 or higher. No packages need to be installed via pip. All code in LogLens is from the standard library in Python.
 
-2.The files of this repository, such as loglens.py and the sample CSV in data/.
+The files in this repo (loglens.py and sample CSV in data/)
+
 
 ## Get started
-1.On the GitHub page of this repository click Code → Download ZIP and unzip the file.
+On the GitHub page for this repo, click Code → Download ZIP and then unzip the ZIP.
 
-2. Link the extracted repository to the current location using the link button on the right.4. In the extracted repository, in the root folder, that is the folder that contains loglens.py, data/, and docs/, open a terminal.
+Navigate to a terminal in the root of the repo you just downloaded (where loglens.py, data/, and docs/ are present).
    
 3. From the repository root, run:
 
@@ -26,12 +27,20 @@ This guide is intended for computing students, and for new technical interns who
    Records matching ERROR: 2
    ```
 
-The examples use `python` as the command to start Python. If your computer uses `python3` or `py` to start Python 3.10 or newer, use that command instead. For help finding the repository root, see the [detailed setup instructions](docs/INSTALL.md).
+Note: Examples use python but if you instead use py, python3 or another launcher that can launch Python 3.10 or later just use that. If you have questions about what command you are using or how to determine the root directory of this repo see the [detailed installation instructions](docs/INSTALL.md)
 
-## Input format
+## Count number of records in a CSV
+LogLens expects the presence of columns with the exact names: timestamp, level, and message. For an example of a CSV see the [sample CSV](data/sample_logs.csv). Use --level with one of the uppercase logging levels INFO, WARN or ERROR to filter on a specific level.
+To count all records in the sample CSV from the root of the repo, run:
 
-The input should be a CSV file. Log files tend to have fields describing the time and what happened, but LogLens is flexible and will work with whatever columns your monitoring system uses. A small example is included somewhere in this repository.
+python loglens.py --file data/sample_logs.csv
+
+Expected output:
+
+Records matching ALL: 6
+The --file argument is required and should indicate the location of your CSV. The --level argument is optional and will filter results by the specified log level. To see all available arguments for the command run:
+python loglens.py --help
+See [Run your own file and troubleshoot](docs/INSTALL.md#run-your-own-file) for an example using your own CSV and troubleshooting common problems.
 
 ## Questions
-
-If something doesn't work, just contact the developers or create an issue. Make sure you describe the problem so somebody can help. This is a basic tool, so the instructions should be pretty obvious.
+If a command fails see the [troubleshooting guide](docs/INSTALL.md#troubleshooting). When filing an issue on GitHub be sure to include the command used, any errors that resulted and any environment details (avoid including private log data). If an example is needed include a small CSV that does not contain private data.
