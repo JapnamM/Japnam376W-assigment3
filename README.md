@@ -15,7 +15,7 @@ On the GitHub page for this repo, click Code → Download ZIP and then unzip the
 
 Navigate to a terminal in the root of the repo you just downloaded (where loglens.py, data/, and docs/ are present).
    
-3. From the repository root, run:
+    From the repository root, run:
 
    ```bash
    python loglens.py --file data/sample_logs.csv --level ERROR
